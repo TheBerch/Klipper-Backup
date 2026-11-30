@@ -1,0 +1,39 @@
+{
+    "bed_exclude_area": [],
+    "before_layer_change_gcode": "TIMELAPSE_TAKE_FRAME\n\n",
+    "change_filament_gcode": "M600",
+    "from": "User",
+    "gcode_flavor": "klipper",
+    "inherits": "Artillery Sidewinder X1 0.4 nozzle",
+    "is_custom_defined": "0",
+    "machine_end_gcode": "END_PRINT",
+    "machine_max_acceleration_x": [
+        "4000",
+        "960"
+    ],
+    "machine_max_acceleration_y": [
+        "4000",
+        "960"
+    ],
+    "machine_max_speed_x": [
+        "300",
+        "100"
+    ],
+    "machine_max_speed_y": [
+        "300",
+        "100"
+    ],
+    "machine_max_speed_z": [
+        "20",
+        "12"
+    ],
+    "machine_pause_gcode": "PAUSE",
+    "machine_start_gcode": "START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[hot_plate_temp_initial_layer]\n",
+    "name": "Sidewinder X1 - Klipper",
+    "nozzle_type": "brass",
+    "nozzle_volume": "92",
+    "print_host": "http://192.168.178.28",
+    "printer_settings_id": "Sidewinder X1 - Klipper",
+    "thumbnails": "300x300/PNG",
+    "version": "2.1.1.0"
+}
